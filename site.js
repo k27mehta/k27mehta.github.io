@@ -1,5 +1,5 @@
-// Google Analytics: paste your GA4 measurement ID (looks like G-XXXXXXXXXX) between the quotes.
-const GA_ID = '';
+// Google Analytics (GA4)
+const GA_ID = 'G-J7SGN4F443';
 
 if (GA_ID && !['localhost', '127.0.0.1'].includes(location.hostname)) {
   const tag = document.createElement('script');
