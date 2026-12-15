@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PayPal Assistant | Kritika Mehta</title>
+  <meta name="description" content="Case study: launching PayPal Assistant and bringing it into Checkout.">
+  <meta property="og:title" content="PayPal Assistant | Kritika Mehta">
+  <meta property="og:description" content="Case study: launching PayPal Assistant and bringing it into Checkout.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../Images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,650&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Kritika Mehta, home"><b>KM</b><span>Kritika Mehta</span></a>
+    <button class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#speaking">Speaking</a>
+      <a href="../Pages/publications.html">Publications</a>
+      <a href="../index.html#about">About</a>
+      <a href="../Pages/interests.html">Interests</a>
+      <a class="cta" href="../Pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <div class="page-head">
+    <h1>An assistant that helps people finish what they started</h1>
+    <p>I led the launch of PayPal Assistant, PayPal’s first agentic AI chatbot and voicebot, and then brought it into Checkout.</p>
+  </div>
+  <dl class="meta">
+    <div><dt>Role</dt><dd>Senior Product Manager, June 2025 to now</dd></div>
+    <div><dt>Work</dt><dd>Vision, research, PRDs, agent framework, evals, rollout</dd></div>
+    <div><dt>Reach</dt><dd>250K+ US merchants, now rolling out to PayPal’s top 10 global markets</dd></div>
+  </dl>
+  <div class="case-body">
+  <nav class="side-nav" aria-label="On this page"><ul><li><a href="#the-product">The product</a></li><li><a href="#the-problem">The problem</a></li><li><a href="#stepping-in-at-checkout">Stepping in at checkout</a></li><li><a href="#many-agents-one-assistant">Many agents, one assistant</a></li><li><a href="#proving-it-works">Proving it works</a></li><li><a href="#the-result">The result</a></li></ul></nav>
+  <div class="story">
+    <h2 id="the-product">The product</h2>
+    <p>PayPal Assistant answers customers in the Help Center, in Checkout, and by voice. People can pick a suggested topic or ask in their own words.</p>
+    <figure><img src="../Images/web/paypal-assistant.webp" width="2000" height="973" alt="PayPal Help Center with the PayPal Assistant chat open, offering help with an unauthorized transaction, a purchase problem, or sending money"><figcaption>PayPal Assistant in the Help Center</figcaption></figure>
+
+    <h2 id="the-problem">The problem</h2>
+    <p>Checkout is where intent turns into revenue, but people who are ready to buy can still drop off at the last step. A card needs updating, or a total looks wrong. Support usually treats each of those as a separate ticket, after the sale is already lost.</p>
+    <p>I led research into why customers contact PayPal, gathered requirements from 20+ partner teams, and turned them into priorities and PRDs.</p>
+
+    <h2 id="stepping-in-at-checkout">Stepping in at checkout</h2>
+    <p>When someone is about to leave checkout, the assistant offers help with the likely reason. Here, a shopper doesn’t recognize their cart total. The assistant breaks it down, answers a question about Pay in 4, and offers a way back to checkout.</p>
+    <figure><video data-autoplay controls muted loop playsinline preload="none" width="1600" height="868" poster="../Images/web/ppa-checkout-poster.webp"><source src="../Images/web/ppa-checkout.mp4" type="video/mp4"></video><figcaption>From cart to answer. The payment step is cut to protect account details.</figcaption></figure>
+    <p>The first Checkout agent shipped within four months of my joining. I ran it like a startup across two organizations, Checkout and Agentic Servicing.</p>
+
+    <h2 id="many-agents-one-assistant">Many agents, one assistant</h2>
+    <p>Behind one conversation are many specialized agents. I built an agent-to-agent framework with Google ADK that coordinates them across frontier LLMs and in-house small models.</p>
+
+    <h2 id="proving-it-works">Proving it works</h2>
+    <p>I drove an evals framework that combines automated and human scoring. It checks two things: whether the conversation was resolved, and whether the agent called the right tools. We launched 45+ agents at 85%+ accuracy, with hallucinations under 5%.</p>
+
+    <h2 id="the-result">The result</h2>
+    <ul>
+      <li>$2.9M in payment volume</li>
+      <li>3.89% lift in checkout conversion</li>
+      <li>50M+ fewer human support contacts</li>
+      <li>11-point rise in customer satisfaction</li>
+    </ul>
+    <p>I spoke about this work at <a href="https://mlopsworld.com/speakers/">MLOps World</a>.</p>
+  </div>
+  </div>
+  <div class="next"><a href="../index.html#projects">All projects</a><a href="./blueprint.html">Next: Version Compare</a></div>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Built by Kritika in Austin, TX</span>
+    <div>
+      <a href="mailto:kritika.mehta042@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/kritikamehta21/">LinkedIn</a>
+      <a href="https://github.com/k27mehta">GitHub</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
