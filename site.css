@@ -128,15 +128,18 @@ section { padding-block: 88px; }
 .talks + .actions, .sj + .actions { margin-top: 36px; }
 .sj { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 56px; align-items: start; }
 .sj-label { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--plum); font-family: var(--body); font-weight: 700; margin-bottom: 18px; }
-.badge-card { display: block; margin-bottom: 20px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 10px 30px -18px rgba(58, 17, 69, .5); }
-.badge-card img { width: 100%; }
-.sj .talks li { grid-template-columns: 170px minmax(0, 1fr); padding: 22px 0; }
+.sj .talks li { grid-template-columns: 150px minmax(0, 1fr); padding: 22px 0; }
 .sj .talks b { font-size: 1.1rem; }
 .sj .talks div a { display: inline-block; margin-top: 8px; font-weight: 600; }
+.sj .when { display: grid; gap: 10px; align-content: start; }
+.badge { display: block; width: 132px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 6px 16px -10px rgba(58, 17, 69, .6); transition: transform .3s; }
+.badge:hover { transform: scale(1.04); }
+.badge img { width: 100%; }
+.judges li.has-thumb { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 16px; align-items: start; }
+.thumb { display: block; border-radius: 8px; overflow: hidden; box-shadow: 0 8px 18px -10px rgba(58, 17, 69, .7); transform: rotate(-2deg); transition: transform .3s; }
+.thumb:hover { transform: rotate(0) scale(1.05); }
+.thumb img { width: 100%; }
 .sj-judge { background: var(--lilac); border: 1px solid var(--line); border-radius: 22px; padding: 26px; position: sticky; top: 96px; }
-.judge-card { display: block; border-radius: 14px; overflow: hidden; transform: rotate(-1.5deg); box-shadow: 0 18px 36px -20px rgba(58, 17, 69, .65); transition: transform .35s cubic-bezier(.2, .7, .2, 1); }
-.judge-card:hover { transform: rotate(0deg) scale(1.02); }
-.judge-card img { width: 100%; }
 .judges { margin: 22px 0 0; padding: 0; list-style: none; }
 .judges li { padding: 16px 0; border-top: 1px solid var(--line); }
 .judges li:first-child { border-top: 0; padding-top: 4px; }
@@ -240,6 +243,7 @@ footer div div { display: flex; gap: 24px; }
   .contact-list a, .talks li, .sj .talks li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .sj { grid-template-columns: minmax(0, 1fr); gap: 40px; }
   .sj-judge { position: static; max-width: 460px; }
+  .sj .when { margin-bottom: 8px; }
   .case-body { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .side-nav { top: 68px; z-index: 5; margin: 0 -24px; background: #fff; border-bottom: 1px solid var(--line); }
   .side-nav ul { position: relative; display: flex; gap: 22px; overflow-x: auto; border: 0; padding: 0 24px; scrollbar-width: none; }
