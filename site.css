@@ -125,7 +125,23 @@ section { padding-block: 88px; }
 .talks li { display: grid; grid-template-columns: 250px minmax(0, 1fr) auto; gap: 8px 40px; align-items: baseline; padding: 28px 0; border-top: 1px solid var(--line); }
 .talks b { display: block; font: 650 1.2rem/1.25 var(--display); }
 .talks p { margin-top: 6px; color: var(--muted); }
-.talks + .actions { margin-top: 36px; }
+.talks + .actions, .sj + .actions { margin-top: 36px; }
+.sj { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.sj-label { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--plum); font-family: var(--body); font-weight: 700; margin-bottom: 18px; }
+.badge-card { display: block; margin-bottom: 20px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 10px 30px -18px rgba(58, 17, 69, .5); }
+.badge-card img { width: 100%; }
+.sj .talks li { grid-template-columns: 170px minmax(0, 1fr); padding: 22px 0; }
+.sj .talks b { font-size: 1.1rem; }
+.sj .talks div a { display: inline-block; margin-top: 8px; font-weight: 600; }
+.sj-judge { background: var(--lilac); border: 1px solid var(--line); border-radius: 22px; padding: 26px; position: sticky; top: 96px; }
+.judge-card { display: block; border-radius: 14px; overflow: hidden; transform: rotate(-1.5deg); box-shadow: 0 18px 36px -20px rgba(58, 17, 69, .65); transition: transform .35s cubic-bezier(.2, .7, .2, 1); }
+.judge-card:hover { transform: rotate(0deg) scale(1.02); }
+.judge-card img { width: 100%; }
+.judges { margin: 22px 0 0; padding: 0; list-style: none; }
+.judges li { padding: 16px 0; border-top: 1px solid var(--line); }
+.judges li:first-child { border-top: 0; padding-top: 4px; }
+.judges b { display: block; font: 650 1.1rem/1.25 var(--display); margin: 2px 0 4px; }
+.judges p { color: var(--muted); font-size: .98rem; }
 
 /* Contact */
 .contact-list { border-bottom: 1px solid var(--line); }
@@ -221,7 +237,9 @@ footer div div { display: flex; gap: 24px; }
   .calls, .cases, .builds { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .job { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .job dl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .contact-list a, .talks li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .contact-list a, .talks li, .sj .talks li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .sj { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .sj-judge { position: static; max-width: 460px; }
   .case-body { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .side-nav { top: 68px; z-index: 5; margin: 0 -24px; background: #fff; border-bottom: 1px solid var(--line); }
   .side-nav ul { position: relative; display: flex; gap: 22px; overflow-x: auto; border: 0; padding: 0 24px; scrollbar-width: none; }
