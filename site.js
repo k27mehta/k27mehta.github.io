@@ -95,3 +95,23 @@ function initPage() {
   mark();
 }
 initPage();
+
+{
+  const links = document.querySelectorAll('a.zoomable[data-full]');
+  if (links.length) {
+    const box = document.createElement('dialog');
+    box.className = 'lightbox';
+    box.setAttribute('aria-label', 'Enlarged image');
+    box.innerHTML = '<img alt=""><button type="button" aria-label="Close">\u00d7</button>';
+    document.body.append(box);
+    const img = box.querySelector('img');
+    links.forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      img.src = a.dataset.full;
+      img.alt = a.querySelector('img')?.alt || '';
+      box.showModal();
+    }));
+    box.querySelector('button').addEventListener('click', () => box.close());
+    box.addEventListener('click', (e) => { if (e.target !== img && !e.target.closest('button')) box.close(); });
+  }
+}
