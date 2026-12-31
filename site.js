@@ -10,6 +10,17 @@ if (GA_ID && !['localhost', '127.0.0.1'].includes(location.hostname)) {
   window.gtag = function () { dataLayer.push(arguments); };
   gtag('js', new Date());
   gtag('config', GA_ID);
+
+  // Google counts downloads and links to other sites by itself, but not email links
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="mailto:"]');
+    if (!link) return;
+    const label = (link.querySelector('h3') || link).textContent.trim();
+    gtag('event', 'email_click', {
+      link_id: link.id || 'email',
+      link_text: label.includes('@') ? 'Email address' : label,
+    });
+  });
 }
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
